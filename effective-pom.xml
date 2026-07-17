@@ -1,0 +1,385 @@
+[INFO] NETBEANS-ExecEvent:{"type":"ProjectDiscoveryStarted"}
+[INFO] Scanning for projects...
+[INFO] NETBEANS-ExecEvent:{"mvncoreurls":["file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven-nblib\/netbeans-eventspy.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/conf\/logging\/","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/commons-cli-1.4.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/commons-lang3-3.8.1.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/guava-25.1-android.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/guice-4.2.2-no_aop.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/jansi-2.4.0.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/javax.annotation-api-1.2.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/javax.inject-1.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/jcl-over-slf4j-1.7.36.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/maven-artifact-3.8.7.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/maven-builder-support-3.8.7.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/maven-compat-3.8.7.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/maven-core-3.8.7.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/maven-embedder-3.8.7.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/maven-model-3.8.7.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/maven-model-builder-3.8.7.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/maven-plugin-api-3.8.7.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/maven-repository-metadata-3.8.7.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/maven-resolver-api-1.6.3.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/maven-resolver-connector-basic-1.6.3.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/maven-resolver-impl-1.6.3.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/maven-resolver-provider-3.8.7.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/maven-resolver-spi-1.6.3.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/maven-resolver-transport-wagon-1.6.3.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/maven-resolver-util-1.6.3.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/maven-settings-3.8.7.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/maven-settings-builder-3.8.7.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/maven-shared-utils-3.3.4.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/maven-slf4j-provider-3.8.7.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/org.eclipse.sisu.inject-0.3.5.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/org.eclipse.sisu.plexus-0.3.5.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/plexus-cipher-2.0.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/plexus-component-annotations-2.1.0.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/plexus-interpolation-1.26.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/plexus-sec-dispatcher-2.0.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/plexus-utils-3.3.1.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/slf4j-api-1.7.36.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/wagon-file-3.5.3.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/wagon-http-3.5.3-shaded.jar","file:\/C:\/Program%20Files\/NetBeans-17\/netbeans\/java\/maven\/lib\/wagon-provider-api-3.5.3.jar"],"prjcount":1,"type":"SessionStarted"}
+[INFO] NETBEANS-ExecEvent:{"prj":{"file":"C:\\Users\\Lenovo\\Documents\\A sýt\\group_project\\group_project_2\\GroupProject\\StaffManagement\\StaffManagement","id":"fu.swt301:StaffManagement:1.0-SNAPSHOT"},"type":"ProjectStarted"}
+[INFO] 
+[INFO] ---------------------< fu.swt301:StaffManagement >----------------------
+[INFO] Building StaffManagement Maven Webapp 1.0-SNAPSHOT
+[INFO] --------------------------------[ war ]---------------------------------
+[INFO] NETBEANS-ExecEvent:{"mojo":{"impl":"org.apache.maven.plugins.help.EffectivePomMojo","goal":"effective-pom","id":"org.apache.maven.plugins:maven-help-plugin:3.5.2","source":"CLI","execId":"default-cli"},"type":"MojoStarted"}
+[INFO] 
+[INFO] --- maven-help-plugin:3.5.2:effective-pom (default-cli) @ StaffManagement ---
+[INFO] 
+Effective POMs, after inheritance, interpolation, and profiles are applied:
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ====================================================================== -->
+<!--                                                                        -->
+<!-- Generated by Maven Help Plugin                                         -->
+<!-- See: https://maven.apache.org/plugins/maven-help-plugin/               -->
+<!--                                                                        -->
+<!-- ====================================================================== -->
+<!-- ====================================================================== -->
+<!--                                                                        -->
+<!-- Effective POM for project 'fu.swt301:StaffManagement:war:1.0-SNAPSHOT' -->
+<!--                                                                        -->
+<!-- ====================================================================== -->
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>fu.swt301</groupId>
+  <artifactId>StaffManagement</artifactId>
+  <version>1.0-SNAPSHOT</version>
+  <packaging>war</packaging>
+  <name>StaffManagement Maven Webapp</name>
+  <url>http://maven.apache.org</url>
+  <properties>
+    <jacoco.version>0.8.11</jacoco.version>
+    <junit.version>5.10.2</junit.version>
+    <maven.compiler.release>17</maven.compiler.release>
+    <mockito.version>5.12.0</mockito.version>
+    <mssql.version>13.2.0.jre11</mssql.version>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+  </properties>
+  <dependencies>
+    <dependency>
+      <groupId>com.microsoft.sqlserver</groupId>
+      <artifactId>mssql-jdbc</artifactId>
+      <version>13.2.0.jre11</version>
+      <scope>compile</scope>
+    </dependency>
+    <dependency>
+      <groupId>jakarta.servlet</groupId>
+      <artifactId>jakarta.servlet-api</artifactId>
+      <version>6.0.0</version>
+      <scope>provided</scope>
+    </dependency>
+    <dependency>
+      <groupId>jakarta.servlet.jsp</groupId>
+      <artifactId>jakarta.servlet.jsp-api</artifactId>
+      <version>3.1.1</version>
+      <scope>provided</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.glassfish.web</groupId>
+      <artifactId>jakarta.servlet.jsp.jstl</artifactId>
+      <version>3.0.1</version>
+      <scope>compile</scope>
+    </dependency>
+    <dependency>
+      <groupId>jakarta.servlet.jsp.jstl</groupId>
+      <artifactId>jakarta.servlet.jsp.jstl-api</artifactId>
+      <version>3.0.1</version>
+      <scope>compile</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.mindrot</groupId>
+      <artifactId>jbcrypt</artifactId>
+      <version>0.4</version>
+      <scope>compile</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.junit.jupiter</groupId>
+      <artifactId>junit-jupiter</artifactId>
+      <version>5.10.2</version>
+      <scope>test</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.mockito</groupId>
+      <artifactId>mockito-core</artifactId>
+      <version>5.12.0</version>
+      <scope>test</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.mockito</groupId>
+      <artifactId>mockito-junit-jupiter</artifactId>
+      <version>5.12.0</version>
+      <scope>test</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.assertj</groupId>
+      <artifactId>assertj-core</artifactId>
+      <version>3.26.3</version>
+      <scope>test</scope>
+    </dependency>
+    <dependency>
+      <groupId>com.h2database</groupId>
+      <artifactId>h2</artifactId>
+      <version>2.3.232</version>
+      <scope>test</scope>
+    </dependency>
+  </dependencies>
+  <repositories>
+    <repository>
+      <snapshots>
+        <enabled>false</enabled>
+      </snapshots>
+      <id>central</id>
+      <name>Central Repository</name>
+      <url>https://repo.maven.apache.org/maven2</url>
+    </repository>
+  </repositories>
+  <pluginRepositories>
+    <pluginRepository>
+      <releases>
+        <updatePolicy>never</updatePolicy>
+      </releases>
+      <snapshots>
+        <enabled>false</enabled>
+      </snapshots>
+      <id>central</id>
+      <name>Central Repository</name>
+      <url>https://repo.maven.apache.org/maven2</url>
+    </pluginRepository>
+  </pluginRepositories>
+  <build>
+    <sourceDirectory>C:\Users\Lenovo\Documents\A sýt\group_project\group_project_2\GroupProject\StaffManagement\StaffManagement\src\main\java</sourceDirectory>
+    <scriptSourceDirectory>C:\Users\Lenovo\Documents\A sýt\group_project\group_project_2\GroupProject\StaffManagement\StaffManagement\src\main\scripts</scriptSourceDirectory>
+    <testSourceDirectory>C:\Users\Lenovo\Documents\A sýt\group_project\group_project_2\GroupProject\StaffManagement\StaffManagement\src\test\java</testSourceDirectory>
+    <outputDirectory>C:\Users\Lenovo\Documents\A sýt\group_project\group_project_2\GroupProject\StaffManagement\StaffManagement\target\classes</outputDirectory>
+    <testOutputDirectory>C:\Users\Lenovo\Documents\A sýt\group_project\group_project_2\GroupProject\StaffManagement\StaffManagement\target\test-classes</testOutputDirectory>
+    <resources>
+      <resource>
+        <directory>C:\Users\Lenovo\Documents\A sýt\group_project\group_project_2\GroupProject\StaffManagement\StaffManagement\src\main\resources</directory>
+      </resource>
+    </resources>
+    <testResources>
+      <testResource>
+        <directory>C:\Users\Lenovo\Documents\A sýt\group_project\group_project_2\GroupProject\StaffManagement\StaffManagement\src\test\resources</directory>
+      </testResource>
+    </testResources>
+    <directory>C:\Users\Lenovo\Documents\A sýt\group_project\group_project_2\GroupProject\StaffManagement\StaffManagement\target</directory>
+    <finalName>StaffManagement</finalName>
+    <pluginManagement>
+      <plugins>
+        <plugin>
+          <artifactId>maven-antrun-plugin</artifactId>
+          <version>1.3</version>
+        </plugin>
+        <plugin>
+          <artifactId>maven-assembly-plugin</artifactId>
+          <version>2.2-beta-5</version>
+        </plugin>
+        <plugin>
+          <artifactId>maven-dependency-plugin</artifactId>
+          <version>2.8</version>
+        </plugin>
+        <plugin>
+          <artifactId>maven-release-plugin</artifactId>
+          <version>2.5.3</version>
+        </plugin>
+      </plugins>
+    </pluginManagement>
+    <plugins>
+      <plugin>
+        <artifactId>maven-compiler-plugin</artifactId>
+        <version>3.13.0</version>
+        <executions>
+          <execution>
+            <id>default-compile</id>
+            <phase>compile</phase>
+            <goals>
+              <goal>compile</goal>
+            </goals>
+            <configuration>
+              <release>17</release>
+              <encoding>UTF-8</encoding>
+            </configuration>
+          </execution>
+          <execution>
+            <id>default-testCompile</id>
+            <phase>test-compile</phase>
+            <goals>
+              <goal>testCompile</goal>
+            </goals>
+            <configuration>
+              <release>17</release>
+              <encoding>UTF-8</encoding>
+            </configuration>
+          </execution>
+        </executions>
+        <configuration>
+          <release>17</release>
+          <encoding>UTF-8</encoding>
+        </configuration>
+      </plugin>
+      <plugin>
+        <artifactId>maven-war-plugin</artifactId>
+        <version>3.4.0</version>
+        <executions>
+          <execution>
+            <id>default-war</id>
+            <phase>package</phase>
+            <goals>
+              <goal>war</goal>
+            </goals>
+          </execution>
+        </executions>
+      </plugin>
+      <plugin>
+        <artifactId>maven-surefire-plugin</artifactId>
+        <version>3.2.5</version>
+        <executions>
+          <execution>
+            <id>default-test</id>
+            <phase>test</phase>
+            <goals>
+              <goal>test</goal>
+            </goals>
+            <configuration>
+              <useSystemClassLoader>true</useSystemClassLoader>
+              <forkCount>1</forkCount>
+              <reuseForks>true</reuseForks>
+              <argLine>${argLine} -Dfile.encoding=UTF-8</argLine>
+            </configuration>
+          </execution>
+        </executions>
+        <configuration>
+          <useSystemClassLoader>true</useSystemClassLoader>
+          <forkCount>1</forkCount>
+          <reuseForks>true</reuseForks>
+          <argLine>${argLine} -Dfile.encoding=UTF-8</argLine>
+        </configuration>
+      </plugin>
+      <plugin>
+        <groupId>org.jacoco</groupId>
+        <artifactId>jacoco-maven-plugin</artifactId>
+        <version>0.8.11</version>
+        <executions>
+          <execution>
+            <id>prepare-agent</id>
+            <goals>
+              <goal>prepare-agent</goal>
+            </goals>
+          </execution>
+          <execution>
+            <id>report</id>
+            <phase>verify</phase>
+            <goals>
+              <goal>report</goal>
+            </goals>
+          </execution>
+        </executions>
+      </plugin>
+      <plugin>
+        <artifactId>maven-clean-plugin</artifactId>
+        <version>2.5</version>
+        <executions>
+          <execution>
+            <id>default-clean</id>
+            <phase>clean</phase>
+            <goals>
+              <goal>clean</goal>
+            </goals>
+          </execution>
+        </executions>
+      </plugin>
+      <plugin>
+        <artifactId>maven-resources-plugin</artifactId>
+        <version>2.6</version>
+        <executions>
+          <execution>
+            <id>default-testResources</id>
+            <phase>process-test-resources</phase>
+            <goals>
+              <goal>testResources</goal>
+            </goals>
+          </execution>
+          <execution>
+            <id>default-resources</id>
+            <phase>process-resources</phase>
+            <goals>
+              <goal>resources</goal>
+            </goals>
+          </execution>
+        </executions>
+      </plugin>
+      <plugin>
+        <artifactId>maven-install-plugin</artifactId>
+        <version>2.4</version>
+        <executions>
+          <execution>
+            <id>default-install</id>
+            <phase>install</phase>
+            <goals>
+              <goal>install</goal>
+            </goals>
+          </execution>
+        </executions>
+      </plugin>
+      <plugin>
+        <artifactId>maven-deploy-plugin</artifactId>
+        <version>2.7</version>
+        <executions>
+          <execution>
+            <id>default-deploy</id>
+            <phase>deploy</phase>
+            <goals>
+              <goal>deploy</goal>
+            </goals>
+          </execution>
+        </executions>
+      </plugin>
+      <plugin>
+        <artifactId>maven-site-plugin</artifactId>
+        <version>3.3</version>
+        <executions>
+          <execution>
+            <id>default-site</id>
+            <phase>site</phase>
+            <goals>
+              <goal>site</goal>
+            </goals>
+            <configuration>
+              <outputDirectory>C:\Users\Lenovo\Documents\A sýt\group_project\group_project_2\GroupProject\StaffManagement\StaffManagement\target\site</outputDirectory>
+              <reportPlugins>
+                <reportPlugin>
+                  <groupId>org.apache.maven.plugins</groupId>
+                  <artifactId>maven-project-info-reports-plugin</artifactId>
+                </reportPlugin>
+              </reportPlugins>
+            </configuration>
+          </execution>
+          <execution>
+            <id>default-deploy</id>
+            <phase>site-deploy</phase>
+            <goals>
+              <goal>deploy</goal>
+            </goals>
+            <configuration>
+              <outputDirectory>C:\Users\Lenovo\Documents\A sýt\group_project\group_project_2\GroupProject\StaffManagement\StaffManagement\target\site</outputDirectory>
+              <reportPlugins>
+                <reportPlugin>
+                  <groupId>org.apache.maven.plugins</groupId>
+                  <artifactId>maven-project-info-reports-plugin</artifactId>
+                </reportPlugin>
+              </reportPlugins>
+            </configuration>
+          </execution>
+        </executions>
+        <configuration>
+          <outputDirectory>C:\Users\Lenovo\Documents\A sýt\group_project\group_project_2\GroupProject\StaffManagement\StaffManagement\target\site</outputDirectory>
+          <reportPlugins>
+            <reportPlugin>
+              <groupId>org.apache.maven.plugins</groupId>
+              <artifactId>maven-project-info-reports-plugin</artifactId>
+            </reportPlugin>
+          </reportPlugins>
+        </configuration>
+      </plugin>
+    </plugins>
+  </build>
+  <reporting>
+    <outputDirectory>C:\Users\Lenovo\Documents\A sýt\group_project\group_project_2\GroupProject\StaffManagement\StaffManagement\target\site</outputDirectory>
+  </reporting>
+</project>
+
+
+[INFO] NETBEANS-ExecEvent:{"mojo":{"impl":"org.apache.maven.plugins.help.EffectivePomMojo","urls":["file:\/C:\/Users\/Lenovo\/.m2\/repository\/org\/apache\/maven\/plugins\/maven-help-plugin\/3.5.2\/maven-help-plugin-3.5.2.jar","file:\/C:\/Users\/Lenovo\/.m2\/repository\/org\/apache\/maven\/plugin-tools\/maven-plugin-tools-generators\/3.15.2\/maven-plugin-tools-generators-3.15.2.jar","file:\/C:\/Users\/Lenovo\/.m2\/repository\/org\/jsoup\/jsoup\/1.19.1\/jsoup-1.19.1.jar","file:\/C:\/Users\/Lenovo\/.m2\/repository\/org\/apache\/maven\/shared\/maven-shared-utils\/3.4.2\/maven-shared-utils-3.4.2.jar","file:\/C:\/Users\/Lenovo\/.m2\/repository\/org\/apache\/maven\/reporting\/maven-reporting-api\/4.0.0\/maven-reporting-api-4.0.0.jar","file:\/C:\/Users\/Lenovo\/.m2\/repository\/org\/codehaus\/plexus\/plexus-interactivity-api\/1.5.1\/plexus-interactivity-api-1.5.1.jar","file:\/C:\/Users\/Lenovo\/.m2\/repository\/org\/codehaus\/plexus\/plexus-utils\/4.0.3\/plexus-utils-4.0.3.jar","file:\/C:\/Users\/Lenovo\/.m2\/repository\/org\/codehaus\/plexus\/plexus-xml\/3.0.1\/plexus-xml-3.0.1.jar","file:\/C:\/Users\/Lenovo\/.m2\/repository\/org\/jdom\/jdom2\/2.0.6.1\/jdom2-2.0.6.1.jar","file:\/C:\/Users\/Lenovo\/.m2\/repository\/com\/thoughtworks\/xstream\/xstream\/1.4.21\/xstream-1.4.21.jar","file:\/C:\/Users\/Lenovo\/.m2\/repository\/io\/github\/x-stream\/mxparser\/1.2.2\/mxparser-1.2.2.jar","file:\/C:\/Users\/Lenovo\/.m2\/repository\/xmlpull\/xmlpull\/1.1.3.1\/xmlpull-1.1.3.1.jar"],"goal":"effective-pom","id":"org.apache.maven.plugins:maven-help-plugin:3.5.2","source":"CLI","execId":"default-cli"},"type":"MojoSucceeded"}
+[INFO] NETBEANS-ExecEvent:{"prj":{"file":"C:\\Users\\Lenovo\\Documents\\A sýt\\group_project\\group_project_2\\GroupProject\\StaffManagement\\StaffManagement","id":"fu.swt301:StaffManagement:1.0-SNAPSHOT"},"type":"ProjectSucceeded"}
+[INFO] NETBEANS-ExecEvent:{"prjcount":1,"type":"SessionEnded"}
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.619 s
+[INFO] Finished at: 2026-07-10T17:10:39+07:00
+[INFO] ------------------------------------------------------------------------
